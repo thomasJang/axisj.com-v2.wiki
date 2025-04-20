@@ -1,1 +1,0 @@
-[AXISJ.com](https://www.axisj.com/)
